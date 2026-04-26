@@ -1,0 +1,23 @@
+html, body, #__next {
+  margin: 0; padding: 0; height: 100%; min-height: 100%;
+  background: #fdf8f3;
+  font-family: "Nunito", -apple-system, system-ui, sans-serif;
+  color: #3a2a3a;
+  -webkit-font-smoothing: antialiased;
+}
+* { box-sizing: border-box; }
+button { font-family: inherit; }
+button:active { transform: translateY(0.5px); }
+
+@keyframes pollyShake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-6px); }
+  75% { transform: translateX(6px); }
+}
+@keyframes pollyWave {
+  0%, 100% { transform: scaleY(0.4); }
+  50% { transform: scaleY(1.0); }
+}
+
+/* Hide native scrollbars in the phone view for a cleaner look */
+::-webkit-scrollbar { width: 0; height: 0; }
